@@ -1,0 +1,1 @@
+{"description":"Liquid favorite convergence harvester for predicted-predictions-week-01 on predicted.gg","engines":{"node":">=22"},"name":"calm-favorites-harvest","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","dry":"DRY_RUN=1 ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}
